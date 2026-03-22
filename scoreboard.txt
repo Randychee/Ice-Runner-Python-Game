@@ -1,0 +1,13 @@
+LEVEL 1
+randy,3586
+ra,2489
+randy,2452
+ac,2381
+ranndy,2286
+
+LEVEL 2
+ra,5141
+nvskjdnk,4279
+f,3685
+DD,3668
+randy,3552
